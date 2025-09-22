@@ -1,0 +1,68 @@
+body {
+ background-color:lightyellow;
+ font-family:"Times New Roman",Times,serif;
+ font-size:12pt;
+ color: #800000;/*Dark maroon for body text*/
+ text-align:center;/*Keeps paragraphs left-aligned*/
+}
+h1 {
+ display: inline-block; 	/* Shrinks width to fit text*/
+ background-color: lightyellow;/* Background only around text*/
+ font-size:32pt;
+ color:red; 	/Bright red text*/
+ padding: 5px 10px; 	/* Space around the text*/
+ margin: 20px auto; 	/*Centers the h1 horizontally*/
+ text-align: center;	/* Centers text inside the h1 box*/
+
+}
+
+h2 {
+
+	text-align:center;/*Keeps paragraphsleft-aligned*/
+
+
+}
+
+p {
+
+font-family:"Times New Roman",Times,serif;
+ font-size:12pt;
+ color: black;
+ text-align:center;
+}
+p.shrt{
+
+display: inline-block; 	/* Shrinks width to fit text*/
+ background-color: lightyellow;/* Background only around text*/
+ width:600px; 	/*Fixed width of container*/
+ padding: 5px 10px; 	/* Space around the text*/
+ margin: 20px auto; 	/*Centers the h1 horizontally*/
+ text-align: center;	/* Centers text inside the h1 box*/
+
+
+ font-size:32pt;
+ color:red; 	/Bright red text*/
+
+
+
+}
+
+img {
+ display:block; /*makes the image act as a block element*/
+ float:center; /*aligns the image to the center*/
+margin:0 15px 15px 0; 	/*adds space around the image: top right bottom left*/
+text-align: center;
+
+
+}
+
+
+
+.row {
+ display:flex; 	/*enables horizontal layout*/
+ gap:20px; 	/*optional space between paragraph*/
+
+}
+
+
+
